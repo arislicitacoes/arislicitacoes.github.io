@@ -12,22 +12,27 @@
 <header class="site">
   <div class="nav">
     <a class="brand" href="../"><img src="../assets/aris-selo.png" alt="Selo do Aris"> Aris Licitações</a>
-    <nav aria-label="Menu principal">
-      <a href="../#ferramentas">Ferramentas</a>
-      <a href="../#jornada">Jornada</a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="../#planos">Planos</a>
+      <details class="dropdown"><summary>Ferramentas <span aria-hidden="true">▾</span></summary><div class="dropdown-menu"><a href="../#ferramenta-busca">🔎 Banco de dados do Aris</a><a href="../#ferramenta-boletins">📬 Boletins do Aris</a><a href="../#ferramenta-documentos">🗂️ Gestão de documentos</a><a href="../#ferramenta-chat">💬 Monitoramento de chat</a><a href="../#ferramenta-concorrentes">🕵️ Análise de concorrentes</a><a href="../#ferramenta-mercado">📊 Análise de mercado</a><a href="../#ferramenta-juridica">⚖️ Consultoria jurídica</a><a href="../#ferramenta-cadastral">📝 Assessoria cadastral</a></div></details>
+      <a href="../#o-aris">O Aris</a>
+      <a href="../#faq">Ajuda</a>
       <a href="./">Blog</a>
-      <a href="../#faq">FAQ</a>
     </nav>
+    <div class="nav-acoes">
+      <a class="btn alt small" href="../#ferramenta-boletins">Acessar conta</a>
+      <a class="btn small" href="../#ferramenta-boletins">Cadastrar</a>
+    </div>
   </div>
 </header>
+<section class="blog-hero"><div class="wrap"><p class="breadcrumb"><a href="../">Home</a> » Blog</p><h1>Blog do Aris</h1><p>Licitações e contratos públicos, sem juridiquês — um artigo novo a cada três dias, por mim, Aris.</p></div></section>
 <main class="wrap">
   <section class="bloco">
-    <p class="eyebrow">Blog do Aris</p>
-    <h1 style="font-size:clamp(2rem,4.5vw,3rem)">Licitações e contratos públicos, sem juridiquês</h1>
-    <p class="lead">Eu publico um artigo novo a cada três dias. Me segue aqui e nas redes para não perder.</p>
     <!-- NOVO ARTIGO: copie um bloco <article class="card artigo-card">, ajuste data/título/resumo/link. Mais novo primeiro. -->
     <div class="grid">
       <article class="card artigo-card">
+        <a class="artigo-img" href="lei-14133-o-que-mudou.html"><img src="../assets/aris.jpg" alt="Aris, filósofo grego em modelo 3D, ilustrando o artigo sobre a Lei 14.133/2021"></a>
+        <p class="categoria">Nova Lei de Licitações</p>
         <time datetime="2026-12-16">16 de dezembro de 2026</time>
         <h3><a href="lei-14133-o-que-mudou.html">Lei 14.133/2021: o que mudou e por onde começar</a></h3>
         <p>Modalidades novas, PNCP, fim do convite e da tomada de preços, planejamento em destaque: o mapa inicial da Nova Lei de Licitações.</p>
@@ -46,5 +51,6 @@
     </div>
   </div>
 </footer>
+<script src="../assets/app.js"></script>
 </body>
 </html>
