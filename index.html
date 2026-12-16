@@ -13,17 +13,17 @@
 <header class="site">
   <div class="nav">
     <a class="brand" href="./"><img src="assets/aris-selo.png" alt="Selo do Aris"> Aris Licitações</a>
-    <nav aria-label="Menu principal">
-      <a href="#ferramentas">Ferramentas</a>
-      <a href="#jornada">Jornada</a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#planos">Planos</a>
+      <details class="dropdown"><summary>Ferramentas <span aria-hidden="true">▾</span></summary><div class="dropdown-menu"><a href="#ferramenta-busca">🔎 Banco de dados do Aris</a><a href="#ferramenta-boletins">📬 Boletins do Aris</a><a href="#ferramenta-documentos">🗂️ Gestão de documentos</a><a href="#ferramenta-chat">💬 Monitoramento de chat</a><a href="#ferramenta-concorrentes">🕵️ Análise de concorrentes</a><a href="#ferramenta-mercado">📊 Análise de mercado</a><a href="#ferramenta-juridica">⚖️ Consultoria jurídica</a><a href="#ferramenta-cadastral">📝 Assessoria cadastral</a></div></details>
+      <a href="#o-aris">O Aris</a>
+      <a href="#faq">Ajuda</a>
       <a href="blog/">Blog</a>
-      <a href="#faq">FAQ</a>
     </nav>
-    <nav class="social" aria-label="Redes sociais">
-      <a href="https://www.youtube.com/@arislicitacoes" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.instagram.com/arislicitacoes/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://github.com/arislicitacoes" target="_blank" rel="noopener">GitHub</a>
-    </nav>
+    <div class="nav-acoes">
+      <a class="btn alt small" href="#ferramenta-boletins">Acessar conta</a>
+      <a class="btn small" href="#ferramenta-boletins">Cadastrar</a>
+    </div>
   </div>
 </header>
 
@@ -181,6 +181,8 @@
     <!-- NOVO ARTIGO: copie um <article class="card artigo-card"> abaixo, ajuste data, título, resumo e link. O mais novo fica primeiro. -->
     <div class="grid">
       <article class="card artigo-card">
+        <a class="artigo-img" href="blog/lei-14133-o-que-mudou.html"><img src="assets/aris.jpg" alt="Aris, filósofo grego em modelo 3D, ilustrando o artigo sobre a Lei 14.133/2021"></a>
+        <p class="categoria">Nova Lei de Licitações</p>
         <time datetime="2026-12-16">16 de dezembro de 2026</time>
         <h3><a href="blog/lei-14133-o-que-mudou.html">Lei 14.133/2021: o que mudou e por onde começar</a></h3>
         <p>Modalidades novas, PNCP, fim do convite e da tomada de preços, planejamento em destaque: o mapa inicial da Nova Lei de Licitações, por mim, Aris.</p>
@@ -188,6 +190,29 @@
       </article>
     </div>
     <p style="margin-top:1.2rem"><a class="btn alt" href="blog/">Ver todos os artigos</a></p>
+  </section>
+
+  <section class="bloco suave" id="planos" style="border-radius:24px;padding-left:1.5rem;padding-right:1.5rem">
+    <p class="eyebrow">Planos do Aris</p>
+    <h2>Comece de graça, sem letra miúda</h2>
+    <p class="lead">Hoje tudo o que eu publico aqui é gratuito e sem cadastro. Quando houver algo pago, eu aviso antes — com preço claro e sem surpresa.</p>
+    <div class="grid">
+      <article class="card plano destaque"><p class="categoria">Disponível agora</p><h3>Gratuito</h3><p class="preco">R$ 0</p><ul><li>8 ferramentas no navegador</li><li>Blog com artigo novo a cada 3 dias</li><li>Vídeos no YouTube e Reels no Instagram</li><li>Material de apoio no GitHub</li></ul><a class="btn" href="#ferramentas">Usar as ferramentas</a></article>
+      <article class="card plano"><p class="categoria">Em breve</p><h3>Boletins do Aris</h3><p class="preco">Em breve</p><ul><li>Alertas de editais pelo seu perfil</li><li>Segmento, UF e palavras-chave</li><li>Alterações e resultados</li></ul><a class="btn alt" href="#ferramenta-boletins">Montar meu perfil</a></article>
+      <article class="card plano"><p class="categoria">Sempre</p><h3>Conteúdo do Aris</h3><p class="preco">Aberto</p><ul><li>Artigos sem juridiquês</li><li>Fontes oficiais citadas</li><li>Guias e checklists práticos</li></ul><a class="btn alt" href="blog/">Ler o blog</a></article>
+    </div>
+  </section>
+
+  <section class="bloco" id="o-aris">
+    <div class="sobre-aris">
+      <img src="assets/aris.jpg" alt="Aris, filósofo grego em modelo 3D, com pergaminho e estilete">
+      <div>
+        <p class="eyebrow">O Aris</p>
+        <h2>Eu sou o Aris, dono deste canal</h2>
+        <p class="lead">Filósofo grego de plantão e tradutor oficial do juridiquês. Eu apresento os vídeos, escrevo os artigos e monto as ferramentas para você entender licitações e contratos públicos com método e fonte oficial.</p>
+        <p>Me segue no <a href="https://www.youtube.com/@arislicitacoes" target="_blank" rel="noopener">YouTube</a> e no <a href="https://www.instagram.com/arislicitacoes/" target="_blank" rel="noopener">Instagram</a> — se eu estou na tela, é sinal de conceito importante.</p>
+      </div>
+    </div>
   </section>
 
   <section class="bloco" id="faq">
